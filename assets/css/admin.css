@@ -1,0 +1,63 @@
+/* CSS Khusus untuk Admin Dashboard */
+
+/* Hover effect untuk baris tabel */
+#siswa-table-body tr {
+    transition: background-color 0.2s ease;
+}
+#siswa-table-body tr:hover {
+    background-color: #f8fafc; /* slate-50 */
+}
+
+/* Card Keahlian di dalam Modal Admin */
+.admin-skill-card {
+    background: linear-gradient(145deg, #ffffff, #f8fafc);
+    border: 1px solid #e2e8f0;
+    transition: all 0.3s ease;
+    position: relative;
+}
+.admin-skill-card:hover {
+    border-color: #3b82f6;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+/* Tombol Hapus (X) di pojok kanan atas card keahlian */
+.delete-skill-btn {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    background: rgba(239, 68, 68, 0.1);
+    color: #ef4444;
+    padding: 4px;
+    border-radius: 50%;
+    transition: all 0.2s ease;
+    opacity: 0;
+}
+.admin-skill-card:hover .delete-skill-btn {
+    opacity: 1;
+}
+.delete-skill-btn:hover {
+    background: #ef4444;
+    color: white;
+    transform: scale(1.1);
+}
+
+/* Tombol Edit di card keahlian */
+.edit-skill-btn {
+    position: absolute;
+    top: 8px;
+    right: 40px;
+    background: rgba(59, 130, 246, 0.1);
+    color: #3b82f6;
+    padding: 4px;
+    border-radius: 50%;
+    transition: all 0.2s ease;
+    opacity: 0;
+}
+.admin-skill-card:hover .edit-skill-btn {
+    opacity: 1;
+}
+.edit-skill-btn:hover {
+    background: #3b82f6;
+    color: white;
+    transform: scale(1.1);
+}
